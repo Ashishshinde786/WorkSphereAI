@@ -1,0 +1,4 @@
+@WorkSphere.API_HostAddress = https://localhost:7199
+
+# WorkSphere AI - Employee ERP API
+# HTTP requests will be added as we develop each module.
